@@ -1,0 +1,50 @@
+[
+  {
+    "resourceType": "Patient",
+    "id": "p1",
+    "meta": {
+      "lastUpdated": "2026-01-01T00:00:00Z"
+    },
+    "active": true
+  },
+  {
+    "resourceType": "MedicationRequest",
+    "id": "r1",
+    "meta": {
+      "lastUpdated": "2026-01-01T00:00:00Z"
+    },
+    "subject": {
+      "reference": "Patient/p1"
+    },
+    "status": "active",
+    "intent": "plan"
+  },
+  {
+    "resourceType": "Appointment",
+    "id": "r2",
+    "meta": {
+      "lastUpdated": "2026-01-01T00:00:00Z"
+    },
+    "participant": [
+      {
+        "actor": {
+          "reference": "Patient/p1"
+        },
+        "status": "accepted"
+      }
+    ],
+    "status": "booked"
+  },
+  {
+    "resourceType": "CarePlan",
+    "id": "r3",
+    "meta": {
+      "lastUpdated": "2026-01-01T00:00:00Z"
+    },
+    "subject": {
+      "reference": "Patient/p1"
+    },
+    "status": "active",
+    "intent": "plan"
+  }
+]
