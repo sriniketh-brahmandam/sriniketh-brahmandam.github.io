@@ -1,0 +1,12 @@
+{
+  "input": 4,
+  "changed": 4,
+  "unchanged": 0,
+  "resource_counts": {
+    "Appointment": 1,
+    "CarePlan": 1,
+    "MedicationRequest": 1,
+    "Patient": 1
+  },
+  "orphans": 0
+}
