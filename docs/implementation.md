@@ -1,12 +1,18 @@
 # Implementation tracker
 
-All platforms are independent demonstrations. No paid cloud services or credentials.
+Independent demonstrations; strict zero cost. No cloud provisioning or Terraform apply.
 
-| Platform | Reference design | Executable implementation | Verified tests |
-|---|---|---|---|
-| Healthcare Data Engineering Platform | Draft | Pending | Pending |
-| Telecom Streaming and Analytics Lakehouse | Draft | Pending | Pending |
-| Banking and Financial Data Engineering Platform | Draft | Pending | Pending |
-| Enterprise Data Warehousing and Reporting Platform | Draft | Pending | Pending |
+| Task | Status |
+|---|---|
+| Retail ETL | Preserved |
+| Four industry pages | Committed |
+| Sanitized technical coverage matrix | Committed |
+| Healthcare JSON/SQLite baseline | Locally executed; two tests passed |
+| Healthcare dashboard snapshot | Committed; browser deployment unverified |
+| Healthcare REST, OAuth/JWT, Moto, Spark, Parquet, Airflow | Pending |
+| Healthcare security, performance, full FHIR conformance | Pending |
+| GitHub CI, Windows and Pages verification | Pending |
+| Telecom, banking, warehouse | Reference designs only; wait for healthcare completion |
+| Supplementary labs | Pending |
 
-Local targets: Moto for AWS APIs; local filesystem and open-source Spark/Delta for Azure patterns; DuckDB/SQLite for warehouse patterns. Commercial services are reference-only unless a local equivalent is explicitly documented. No Terraform apply. Windows PowerShell and WSL2 where required. CI must pass before completion.
+Local targets: Moto, Spark/Delta OSS, DuckDB/SQLite. Commercial services are reference-only unless explicitly demonstrated. No project is complete until execution and tests are verified.
